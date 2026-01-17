@@ -5,4 +5,7 @@ __pycache__/
 mlruns/
 data/
 *.csv
-.npy
+*.npy
+tmp/
+test/
+catboost_info/

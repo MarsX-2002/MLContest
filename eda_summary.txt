@@ -1,0 +1,196 @@
+=== Dataset Shapes ===
+Train: (210000, 32)
+Test: (90000, 31)
+
+=== Column Info ===
+Columns: ['id', 'feature_0', 'feature_1', 'feature_2', 'feature_3', 'feature_4', 'feature_5', 'feature_6', 'feature_7', 'feature_8', 'feature_9', 'feature_10', 'feature_11', 'feature_12', 'feature_13', 'feature_14', 'feature_15', 'feature_16', 'feature_17', 'feature_18', 'feature_19', 'feature_20', 'feature_21', 'feature_22', 'feature_23', 'feature_24', 'feature_25', 'feature_26', 'feature_27', 'feature_28', 'feature_29', 'target']
+
+=== Missing Values (Train) ===
+Series([], )
+
+=== Missing Values (Test) ===
+Series([], )
+
+=== Target Distribution ===
+target
+0    0.735129
+1    0.264871
+
+=== Numerical Features Statistics ===
+                  id      feature_3      feature_5      feature_6      feature_8     feature_10     feature_13     feature_16     feature_19     feature_23     feature_26     feature_28         target
+count  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000  210000.000000
+mean   104999.500000       0.474943       0.493979       0.504758       0.488433       0.501734       0.487867       0.516466       0.469725       0.503038       0.504607       0.508354       0.264871
+std     60621.922602       0.216707       0.213002       0.227451       0.211113       0.203486       0.178829       0.214742       0.194602       0.241129       0.206903       0.203627       0.441266
+min         0.000000      -0.045316       0.088998       0.168071       0.005199       0.090901       0.036728       0.094493       0.214866      -0.036379      -0.047267       0.097789       0.000000
+25%     52499.750000       0.292628       0.317329       0.279475       0.324435       0.353059       0.358832       0.326000       0.310036       0.277035       0.344689       0.367937       0.000000
+50%    104999.500000       0.392511       0.463334       0.479463       0.518313       0.435478       0.410976       0.471367       0.407877       0.554808       0.479531       0.446557       0.000000
+75%    157499.250000       0.645272       0.693924       0.725755       0.608453       0.642320       0.611970       0.704283       0.587072       0.735264       0.637529       0.582502       1.000000
+max    209999.000000       0.944037       1.005793       0.858578       0.960912       1.035818       1.055885       1.008924       1.005086       0.853008       0.995308       1.007003       1.000000
+
+=== Categorical Features ===
+
+Feature: feature_0
+feature_0
+B    178808
+D     15672
+C     15025
+A       495
+Feature: feature_1
+feature_1
+A    156336
+B     53664
+Feature: feature_2
+feature_2
+DJ    22229
+HK    21788
+DP    16573
+GS    11605
+CR    10133
+HX     9078
+CK     7432
+DC     7151
+HQ     6743
+LN     4694
+Feature: feature_4
+feature_4
+I    63422
+F    30685
+K    29358
+L    22280
+H    12182
+N     9229
+M     7976
+G     7851
+A     7388
+J     7026
+Feature: feature_7
+feature_7
+A    204862
+B      5138
+Feature: feature_9
+feature_9
+A    112155
+B     97845
+Feature: feature_11
+feature_11
+A    141203
+E     23157
+C     16436
+F     10067
+J      6343
+I      5553
+N      3314
+L      2088
+R       584
+V       253
+Feature: feature_12
+feature_12
+A    181232
+B     28768
+Feature: feature_14
+feature_14
+A    130965
+B     55937
+C     11258
+D      6175
+E      2284
+F      1747
+K       573
+G       249
+L       210
+J       196
+Feature: feature_15
+feature_15
+B    142544
+D     58131
+A      7805
+C      1520
+Feature: feature_17
+feature_17
+D    172935
+B     18312
+C     17777
+A       976
+Feature: feature_18
+feature_18
+D    144805
+B     59258
+C      3732
+A      2205
+Feature: feature_20
+feature_20
+BM    29772
+AE    17191
+AX    15483
+Y     14695
+H     10884
+S     10512
+AD    10319
+X      9881
+L      9497
+AT     9218
+Feature: feature_21
+feature_21
+A    118172
+C     27142
+D     15929
+G     12708
+Q      7540
+F      6866
+J      6424
+M      5679
+I      3738
+L      2844
+Feature: feature_22
+feature_22
+E    90811
+F    53542
+G    21513
+D    19431
+H    16407
+J     3061
+I     2223
+K     1009
+M      378
+C      365
+Feature: feature_24
+feature_24
+AH    31974
+E     27678
+AS    17681
+J     11318
+AN    11243
+U     10991
+N     10388
+AF     7907
+AK     6830
+AV     5536
+Feature: feature_25
+feature_25
+BI    167175
+AB     28990
+BU      4689
+K       1921
+G        484
+BQ       347
+N        318
+CL       241
+AL       185
+AY       166
+Feature: feature_27
+feature_27
+A    131586
+C     49913
+E     11625
+G      7879
+I      4630
+M      1531
+K      1087
+O       454
+S       410
+F       213
+Feature: feature_29
+feature_29
+A    179969
+B     30031
+=== Potential Categorical Integer Features (Unique values < 20) ===
