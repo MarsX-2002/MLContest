@@ -9,3 +9,5 @@ data/
 tmp/
 test/
 catboost_info/
+.DS_Store
+draft.md
